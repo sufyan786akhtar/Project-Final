@@ -1,0 +1,4 @@
+-- Generated SQL Queries for User Creation
+-- Generated on: 2025-09-23T17:56:53.780398
+
+-- Create profile for admin@fleetpro.com\nINSERT INTO public.profiles (user_id, email, role, full_name, created_at, updated_at)\nVALUES ('c02456d6-a26b-46eb-9381-0977c5546408', 'admin@fleetpro.com', 'admin', 'Fleet Administrator', NOW(), NOW())\nON CONFLICT (user_id) DO UPDATE SET\n  email = EXCLUDED.email,\n  role = EXCLUDED.role,\n  full_name = EXCLUDED.full_name,\n  updated_at = NOW();\n\n-- Create profile for customer@fleetpro.com\nINSERT INTO public.profiles (user_id, email, role, full_name, created_at, updated_at)\nVALUES ('40259de1-edd3-48fc-9c18-46fbba43cd99', 'customer@fleetpro.com', 'user', 'Customer User', NOW(), NOW())\nON CONFLICT (user_id) DO UPDATE SET\n  email = EXCLUDED.email,\n  role = EXCLUDED.role,\n  full_name = EXCLUDED.full_name,\n  updated_at = NOW();\n

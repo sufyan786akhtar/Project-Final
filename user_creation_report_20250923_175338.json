@@ -1,0 +1,10 @@
+[
+  {
+    "success": false,
+    "error": "Exception during user creation: HTTPSConnectionPool(host='masffldtxhcfjrbsqbeo.supabase.co', port=443): Max retries exceeded with url: /auth/v1/signup (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x79f20d813d30>: Failed to resolve 'masffldtxhcfjrbsqbeo.supabase.co' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+    "success": false,
+    "error": "Exception during user creation: HTTPSConnectionPool(host='masffldtxhcfjrbsqbeo.supabase.co', port=443): Max retries exceeded with url: /auth/v1/signup (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x79f20d528640>: Failed to resolve 'masffldtxhcfjrbsqbeo.supabase.co' ([Errno -2] Name or service not known)\"))"
+  }
+]
